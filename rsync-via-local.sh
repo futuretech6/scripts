@@ -1,5 +1,5 @@
 # 先 rsync 到本地临时目录，再从本地 rsync 到目标服务器。
-# 加载：source /home/ulysses/Git/scripts/rsync-via-local.sh
+# 在脚本所在目录执行 source ./rsync-via-local.sh 加载函数和补全。
 # 用法：rsync-via-local user@src:/src/path [user@src:/src/path ...] user@dst:/dst/path
 # 最后一个参数是目标；多个源需位于同一主机，目标应为目录。
 # 要求：本机和两端安装 rsync，本机能分别 SSH 登录两端，并有足够缓存空间。
